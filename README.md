@@ -101,6 +101,11 @@ fl-cfRNAmeta/
 
 - **`spliced_reads.sh`**  
   Shell script to obtain the number and the % of spliced reads. Needs the deduplicated BAM file as input file.
+
+- **`deconvolution_plots/`** 
+  Directory containing scripts and notebooks needed to generate all cell-type deconvolution analysis plots (more info in `deconvolution_plots/README.md`).
+
+
 ---
 
 ### 2. `nextflow/`
